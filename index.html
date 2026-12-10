@@ -287,6 +287,17 @@
     .founder-meta strong { display: block; color: var(--silver-bright); font-size: 13px; }
     .founder-meta span { display: block; margin-top: 2px; color: var(--muted); font: 10px/1.4 var(--mono); }
 
+    .faq-section { border-top: 1px solid var(--line); background: rgba(18, 24, 32, .26); }
+    .faq-section .section-lead { align-items: end; }
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px 18px; margin-top: 42px; border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 22px; min-height: 76px; padding: 20px 0; color: var(--silver-bright); font: 600 15px/1.35 var(--display); letter-spacing: -.015em; cursor: pointer; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; flex: 0 0 auto; color: var(--cyan); font: 400 22px/1 var(--mono); transition: transform .2s ease; }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+    .faq-item summary:focus-visible { outline: 1px solid var(--cyan); outline-offset: 6px; }
+    .faq-answer { max-width: 560px; padding: 0 34px 22px 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
     .contact-section { padding-top: 90px; }
     .contact-wrap { display: grid; grid-template-columns: minmax(0, .72fr) minmax(420px, 1.28fr); gap: 72px; align-items: start; padding: clamp(28px, 5vw, 62px); border: 1px solid rgba(0, 212, 255, .23); background: linear-gradient(140deg, rgba(0,102,255,.12), rgba(13,17,23,.93) 39%); }
     .contact-copy h2 { margin-top: 12px; font-size: clamp(37px, 5vw, 63px); }
@@ -336,6 +347,7 @@
       .section-intro { max-width: 570px; }
       .loop-step { padding-inline: 19px; }
       .contact-wrap { gap: 42px; }
+      .faq-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
       .shell { width: min(var(--max), calc(100% - 28px)); }
@@ -371,6 +383,8 @@
       .loop-step:last-child { border-bottom: 0; }
       .loop-number { position: absolute; top: 25px; left: 21px; width: 52px; height: 52px; }
       .loop-step h3 { margin-top: 0; }
+      .faq-grid { margin-top: 30px; }
+      .faq-item summary { min-height: 68px; font-size: 14px; }
       .contact-section { padding-top: 58px; }
       .contact-wrap { padding: 25px 19px; }
       .form-row { grid-template-columns: 1fr; }
@@ -397,6 +411,7 @@
         <a href="#suite">Suite</a>
         <a href="#loop">Operating loop</a>
         <a href="#authority">Authority</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
@@ -532,10 +547,81 @@
       </div>
     </section>
 
+    <section class="faq-section" id="faq">
+      <div class="shell">
+        <div class="section-lead reveal">
+          <div><div class="section-kicker">Common questions / 05</div><h2>Clear answers before the first conversation.</h2></div>
+          <p class="section-intro">Good operational work starts with the right expectations. Here are the questions practices usually ask before inviting MediBurgh into the room.</p>
+        </div>
+        <div class="faq-grid reveal">
+          <details class="faq-item" open>
+            <summary>Is MediBurgh only for large medical practices?</summary>
+            <p class="faq-answer">No. MediBurgh works with practices that need clearer control over billing, reconciliation, clinical workflows, or operational handoffs. The right starting point depends on the practice’s current systems, team structure, and most urgent visibility gap—not simply its size.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will MediBurgh replace our current billing or practice-management system?</summary>
+            <p class="faq-answer">Not automatically. MediBurgh first looks at how your current systems are being used and where information or accountability is being lost. We then recommend the smallest practical improvement, whether that means better workflow design, clearer controls, reconciliation support, an audit, or purpose-built tooling.</p>
+          </details>
+          <details class="faq-item">
+            <summary>We already have a billing team. Why would we need MediBurgh?</summary>
+            <p class="faq-answer">A capable billing team can still be held back by unclear processes, disconnected systems, incomplete information, or slow handoffs. MediBurgh helps make those gaps visible so your existing people can work with better context and a clearer operating view.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can MediBurgh work with the systems we already use?</summary>
+            <p class="faq-answer">MediBurgh is designed around the operational reality of South African medical practices and the platforms they already depend on. We begin by mapping your current workflow and system environment before recommending changes.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do you identify billing leakage?</summary>
+            <p class="faq-answer">We review the points where work can become incomplete, delayed, misclassified, or difficult to reconcile. Depending on the engagement, that may include intake, coding, claims, remittances, outstanding balances, compliance checks, and the handoffs between people and systems.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will this create more work for our practice team?</summary>
+            <p class="faq-answer">The purpose is to reduce avoidable work, not add another layer of administration. MediBurgh structures the review around your current operation, keeps requests focused, and prioritises changes that improve visibility and reduce repeated follow-up.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do we need to change everything at once?</summary>
+            <p class="faq-answer">No. MediBurgh uses a staged approach. We identify the highest-value improvement first, clarify what it will change, and build from there. A focused audit or reconciliation review can be a better starting point than a full systems project.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does it take to see useful results?</summary>
+            <p class="faq-answer">The timeline depends on the scope and the condition of the underlying information. A focused review can identify practical priorities quickly. Larger workflow or software work takes longer because it requires proper mapping, testing, and handoff.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will our practice data remain confidential?</summary>
+            <p class="faq-answer">Confidentiality should be agreed as part of the engagement before practice information is shared. MediBurgh should receive only the information needed for the agreed review, and practices should avoid submitting unnecessary patient-identifiable information through a general inquiry form.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens after the first conversation?</summary>
+            <p class="faq-answer">MediBurgh will clarify the practice’s main concern, understand the current workflow, and recommend a practical next step. That may be a Revenue Control Snapshot, a Practice Audit, reconciliation support, workflow mapping, or a broader systems discussion.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is MediBurgh a software company, a billing service, or a consulting firm?</summary>
+            <p class="faq-answer">MediBurgh combines these capabilities around one goal: making practice operations more visible and accountable. The engagement can include operational review, billing and reconciliation control, clinical workflow design, custom tools, or the MediBurgh Billing Manual™, depending on what the practice needs.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why work with a founder-led team?</summary>
+            <p class="faq-answer">Direct founder oversight keeps the work close to the decisions that matter. Questions do not disappear into a large ticket queue, and the practice has a clear point of accountability throughout the engagement.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do we know whether MediBurgh is right for our practice?</summary>
+            <p class="faq-answer">Start with the problem that is costing the practice the most time, visibility, or control. If the issue involves billing leakage, remittance uncertainty, workflow friction, system handoffs, or unclear next actions, a direct conversation is a sensible first step.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What should we prepare before contacting MediBurgh?</summary>
+            <p class="faq-answer">You do not need a finished diagnosis. It is helpful to know what feels unclear or slow, which systems are involved, and whether the main concern is billing, reconciliation, compliance, clinical workflows, or general operational control.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the next step?</summary>
+            <p class="faq-answer">Request a Revenue Control Snapshot or start a direct conversation. Tell MediBurgh where visibility breaks down, and we will help identify the most practical next move.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="contact-section" id="contact">
       <div class="shell">
         <div class="contact-wrap reveal">
-          <div class="contact-copy"><div class="section-kicker">Direct line / 05</div><h2>Let's fix the system inside your practice.</h2><p>Tell us where the friction is. Your inquiry will be addressed directly by the team doing the work.</p><div class="contact-direct"><a href="mailto:Xander@mediburgh.co.za">Xander@mediburgh.co.za</a><a href="tel:+27645711235">064 571 1235</a><a href="https://wa.me/27645711235?text=Hi%20Xander%2C%20I%27d%20like%20to%20discuss%20revenue%20control%20for%20my%20practice." target="_blank" rel="noreferrer">WhatsApp Xander ↗</a><a href="https://www.linkedin.com/in/mrxanderburke" target="_blank" rel="noreferrer">LinkedIn / Xander Burke ↗</a><a href="https://www.mediburgh.co.za" target="_blank" rel="noreferrer">www.mediburgh.co.za ↗</a></div></div>
+          <div class="contact-copy"><div class="section-kicker">Direct line / 06</div><h2>Let's fix the system inside your practice.</h2><p>Tell us where the friction is. Your inquiry will be addressed directly by the team doing the work.</p><div class="contact-direct"><a href="mailto:Xander@mediburgh.co.za">Xander@mediburgh.co.za</a><a href="tel:+27645711235">064 571 1235</a><a href="https://wa.me/27645711235?text=Hi%20Xander%2C%20I%27d%20like%20to%20discuss%20revenue%20control%20for%20my%20practice." target="_blank" rel="noreferrer">WhatsApp Xander ↗</a><a href="https://www.linkedin.com/in/mrxanderburke" target="_blank" rel="noreferrer">LinkedIn / Xander Burke ↗</a><a href="https://www.mediburgh.co.za" target="_blank" rel="noreferrer">www.mediburgh.co.za ↗</a></div></div>
           <form class="inquiry-form" id="inquiry-form">
             <div class="form-row"><div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required /></div><div class="field"><label for="organization">Practice / Organization</label><input id="organization" name="organization" type="text" autocomplete="organization" placeholder="Practice or company" required /></div></div>
             <div class="form-row"><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@practice.co.za" required /></div><div class="field"><label for="interest">Capability</label><select id="interest" name="interest"><option>General / Advisory</option><option>ClinTech</option><option>Induct</option><option>Practice Audit</option><option>Reconcile</option><option>MediBurgh Billing Manual™</option></select></div></div>
