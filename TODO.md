@@ -10,4 +10,5 @@
 - [x] Preserve capability, founder credibility, and contact sections from the existing landing page.
 - [x] Add route, robots, sitemap, favicon, and project-logo metadata for permanent hosting.
 - [x] Add an objection-handling FAQ section with accessible accordion items and a direct path to inquiry.
+- [x] Strengthen the MediBurgh logo and wordmark with a visible hero lockup and consistent liquid-chrome/electric-blue treatment.
 - [ ] Connect the custom mediburgh.co.za domain in the hosting dashboard if it is not already connected.
