@@ -175,11 +175,6 @@
     h1, h2, h3 { font-family: var(--display); letter-spacing: -.055em; text-wrap: pretty; }
     h1 { max-width: 760px; font-size: clamp(47px, 7.3vw, 94px); line-height: .99; font-weight: 700; }
     h1 .chrome, .chrome { color: transparent; background: linear-gradient(112deg, #F7FBFF 0%, #8A98A5 31%, #FFFFFF 47%, #71808D 61%, #00D4FF 82%, #0066FF 100%); background-clip: text; -webkit-background-clip: text; text-shadow: 0 0 24px rgba(0, 212, 255, .09); }
-    .hero-brand-lockup { display: flex; align-items: center; gap: 16px; margin-bottom: 33px; }
-    .hero-brand-lockup img { width: 54px; height: 68px; object-fit: contain; filter: drop-shadow(0 0 18px rgba(0, 212, 255, .36)) drop-shadow(0 0 36px rgba(0, 102, 255, .14)); }
-    .hero-brand-name { display: block; color: transparent; background: linear-gradient(115deg, #FFFFFF 0%, #A5B1BC 28%, #F7FBFF 43%, #7F8C98 57%, #00D4FF 78%, #0066FF 100%); background-clip: text; -webkit-background-clip: text; font: 800 clamp(24px, 3vw, 35px)/1 var(--display); letter-spacing: -.06em; }
-    .hero-brand-name span { color: transparent; background: linear-gradient(115deg, #AEBBC6 0%, #F7FBFF 34%, #00D4FF 76%, #0066FF 100%); background-clip: text; -webkit-background-clip: text; }
-    .hero-brand-lockup small { display: block; margin-top: 8px; color: var(--cyan); font: 600 9px/1.2 var(--mono); letter-spacing: .13em; }
     .hero-copy { max-width: 640px; margin-top: 28px; color: #ADB8C2; font-size: 18px; line-height: 1.7; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
     .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 26px; color: #65727D; font: 11px/1.4 var(--mono); letter-spacing: .02em; }
@@ -363,9 +358,6 @@
       .brand-name { font-size: 16px; }
       .nav-cta { display: none; }
       .hero { padding-top: 128px; }
-      .hero-brand-lockup { gap: 12px; margin-bottom: 28px; }
-      .hero-brand-lockup img { width: 44px; height: 55px; }
-      .hero-brand-lockup small { max-width: 220px; font-size: 8px; }
       h1 { font-size: clamp(44px, 14vw, 74px); }
       .hero-copy { font-size: 16px; }
       .hero-actions { align-items: stretch; flex-direction: column; }
@@ -435,10 +427,6 @@
     <section class="hero">
       <div class="shell hero-grid">
         <div class="hero-copy-block reveal">
-          <div class="hero-brand-lockup" aria-label="MediBurgh healthcare revenue control">
-            <img src="/assets/mediburgh-primary-logo-transparent.webp" width="54" height="68" alt="MediBurgh MB liquid chrome shield logo" />
-            <div><span class="hero-brand-name">Medi<span>Burgh</span></span><small>HEALTHCARE REVENUE CONTROL / SOUTH AFRICA</small></div>
-          </div>
           <div class="eyebrow">Digital products, built with precision</div>
           <h1>Turn complex practice operations into <span class="chrome">clear, accountable performance.</span></h1>
           <p class="hero-copy">MediBurgh helps South African medical practices reduce billing leakage, reconcile faster, and run on one accountable operating view across billing, revenue control, and clinical workflows.</p>
