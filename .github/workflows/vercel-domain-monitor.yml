@@ -1,0 +1,24 @@
+name: Monitor Vercel custom domain
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uptime:
+    name: Check public deployment
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DOMAIN: ${{ vars.PRODUCTION_DOMAIN || 'mediburgh.co.za' }}
+      EXPECTED_CANONICAL: https://${{ vars.PRODUCTION_DOMAIN || 'mediburgh.co.za' }}/
+    steps:
+      - name: Check out monitor
+        uses: actions/checkout@v4
+
+      - name: Run Vercel domain checks
+        run: bash scripts/check-vercel-domain.sh
